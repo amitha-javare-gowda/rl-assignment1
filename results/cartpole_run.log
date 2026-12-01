@@ -1,0 +1,60 @@
+mean 9.36  std 0.81  min 8.0  max 12.0
+done: python3 train_cartpole_pg.py --baseline none --seed 1 --episodes 1500 --quiet --out 
+mean 9.36  std 0.81  min 8.0  max 12.0
+mean 9.34  std 0.78  min 8.0  max 11.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+done: python3 train_cartpole_pg.py --baseline none --seed 0 --episodes 1500 --quiet --out 
+mean 500.00  std 0.00  min 500.0  max 500.0
+done: python3 train_cartpole_pg.py --baseline none --seed 2 --episodes 1500 --quiet --out 
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 9.34  std 0.74  min 8.0  max 11.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 9.34  std 0.74  min 8.0  max 11.0
+mean 78.25  std 80.85  min 8.0  max 228.0
+done: python3 train_cartpole_pg.py --baseline none --seed 3 --episodes 1500 --quiet --out 
+mean 78.25  std 80.85  min 8.0  max 228.0
+mean 9.37  std 0.78  min 8.0  max 12.0
+mean 58.60  std 10.63  min 34.0  max 106.0
+done: python3 train_cartpole_pg.py --baseline none --seed 4 --episodes 1500 --quiet --out 
+mean 58.60  std 10.63  min 34.0  max 106.0
+mean 9.34  std 0.78  min 8.0  max 11.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+done: python3 train_cartpole_pg.py --baseline value --seed 0 --episodes 1500 --quiet --out
+done: python3 train_cartpole_pg.py --baseline value --seed 1 --episodes 1500 --quiet --out
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+done: python3 train_cartpole_pg.py --baseline value --seed 3 --episodes 1500 --quiet --out
+done: python3 train_cartpole_pg.py --baseline value --seed 2 --episodes 1500 --quiet --out
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 498.86  std 13.00  min 294.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 497.18  std 26.37  min 137.0  max 500.0
+mean 492.10  std 43.39  min 138.0  max 500.0
+done: python3 train_cartpole_pg.py --baseline mean --seed 0 --episodes 1500 --quiet --out 
+done: python3 train_cartpole_pg.py --baseline value --seed 4 --episodes 1500 --quiet --out
+mean 497.18  std 26.37  min 137.0  max 500.0
+mean 492.10  std 43.39  min 138.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 498.96  std 9.37  min 391.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+done: python3 train_cartpole_pg.py --baseline mean --seed 1 --episodes 1500 --quiet --out 
+done: python3 train_cartpole_pg.py --baseline mean --seed 2 --episodes 1500 --quiet --out 
+mean 498.96  std 9.37  min 391.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+done: python3 train_cartpole_pg.py --baseline mean --seed 3 --episodes 1500 --quiet --out 
+mean 499.40  std 13.45  min 199.0  max 500.0
+mean 500.00  std 0.00  min 500.0  max 500.0
+done: python3 train_cartpole_pg.py --baseline mean --seed 4 --episodes 1500 --quiet --out 
+mean 328.27  std 15.01  min 289.0  max 375.0
+mean 499.40  std 13.45  min 199.0  max 500.0
+mean 499.75  std 5.50  min 377.0  max 500.0

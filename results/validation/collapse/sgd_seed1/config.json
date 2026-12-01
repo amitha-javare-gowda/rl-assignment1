@@ -1,0 +1,15 @@
+{
+ "baseline": "none",
+ "episodes": 1500,
+ "gamma": 0.95,
+ "lr": 0.1,
+ "value_lr": 0.01,
+ "reduce": "mean",
+ "optimizer": "sgd",
+ "hidden": 128,
+ "batch_episodes": 1,
+ "seed": 1,
+ "snapshot_every": 250,
+ "out": "results/validation/collapse/sgd_seed1",
+ "quiet": true
+}

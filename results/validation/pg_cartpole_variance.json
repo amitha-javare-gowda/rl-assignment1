@@ -1,0 +1,86 @@
+{
+ "1": {
+  "mean_length": 19.093333333333334,
+  "none": {
+   "total_variance": 16.013530731201172,
+   "snr": 0.6504178047180176,
+   "cos_half_split": -0.6878733038902283
+  },
+  "constant": {
+   "total_variance": 9.348766326904297,
+   "snr": 5.355822563171387,
+   "variance_ratio_vs_none": 0.5838041893340188,
+   "cos_half_split": 0.9927691221237183
+  },
+  "value": {
+   "total_variance": 14.888077735900879,
+   "snr": 0.673911452293396,
+   "variance_ratio_vs_none": 0.929718622695279,
+   "cos_half_split": -0.6330543756484985
+  },
+  "cos_value_vs_constant_mean": -0.07898609340190887
+ },
+ "250": {
+  "mean_length": 361.97333333333336,
+  "none": {
+   "total_variance": 5.745563507080078,
+   "snr": 2.2937450408935547,
+   "cos_half_split": 0.6885910630226135
+  },
+  "constant": {
+   "total_variance": 0.6725121736526489,
+   "snr": 0.25017863512039185,
+   "variance_ratio_vs_none": 0.11704894965027073,
+   "cos_half_split": -0.9718095064163208
+  },
+  "value": {
+   "total_variance": 0.4735587239265442,
+   "snr": 0.2695937752723694,
+   "variance_ratio_vs_none": 0.08242163250706264,
+   "cos_half_split": -0.9710950255393982
+  },
+  "cos_value_vs_constant_mean": 0.877162754535675
+ },
+ "500": {
+  "mean_length": 500.0,
+  "none": {
+   "total_variance": 2.497593879699707,
+   "snr": 0.3068021833896637,
+   "cos_half_split": -0.8970307111740112
+  },
+  "constant": {
+   "total_variance": 0.05075143277645111,
+   "snr": 0.7219400405883789,
+   "variance_ratio_vs_none": 0.020320130181674334,
+   "cos_half_split": 0.7208945155143738
+  },
+  "value": {
+   "total_variance": 0.05097530037164688,
+   "snr": 0.7353118062019348,
+   "variance_ratio_vs_none": 0.020409763487159005,
+   "cos_half_split": 0.726434051990509
+  },
+  "cos_value_vs_constant_mean": 0.9999105930328369
+ },
+ "1000": {
+  "mean_length": 500.0,
+  "none": {
+   "total_variance": 2.7761638164520264,
+   "snr": 0.7832098007202148,
+   "cos_half_split": -0.31735658645629883
+  },
+  "constant": {
+   "total_variance": 0.06350380927324295,
+   "snr": 0.34802550077438354,
+   "variance_ratio_vs_none": 0.022874662113564193,
+   "cos_half_split": -0.684043288230896
+  },
+  "value": {
+   "total_variance": 0.06633216887712479,
+   "snr": 0.3639774024486542,
+   "variance_ratio_vs_none": 0.02389346352114702,
+   "cos_half_split": -0.6531438231468201
+  },
+  "cos_value_vs_constant_mean": 0.9887965321540833
+ }
+}

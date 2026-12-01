@@ -1,0 +1,7 @@
+torch>=2.1
+gymnasium[atari]>=1.0
+ale-py>=0.9
+numpy
+scipy
+matplotlib
+reportlab==4.2.5

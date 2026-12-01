@@ -1,0 +1,15 @@
+{
+ "baseline": "none",
+ "episodes": 1500,
+ "gamma": 0.95,
+ "lr": 0.01,
+ "value_lr": 0.01,
+ "reduce": "sum",
+ "optimizer": "adam",
+ "hidden": 128,
+ "batch_episodes": 1,
+ "seed": 1,
+ "snapshot_every": 250,
+ "out": "results/validation/collapse/sum_seed1",
+ "quiet": true
+}

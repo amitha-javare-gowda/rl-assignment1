@@ -1,0 +1,13 @@
+{
+ "baseline": "value",
+ "episodes": 1500,
+ "gamma": 0.95,
+ "lr": 0.01,
+ "value_lr": 0.01,
+ "hidden": 128,
+ "batch_episodes": 1,
+ "seed": 0,
+ "snapshot_every": 250,
+ "out": "results/cartpole/value_seed0",
+ "quiet": true
+}

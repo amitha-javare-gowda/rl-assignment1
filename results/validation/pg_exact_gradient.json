@@ -1,0 +1,43 @@
+{
+ "true_grad_norm": 0.598044753074646,
+ "none": {
+  "relative_error_of_mean": 0.05475354567170143,
+  "max_abs_z_score": 1.358238697052002,
+  "frac_params_|z|>3": 0.0,
+  "total_variance": 34.75514221191406,
+  "cosine_mean_vs_true": 0.9990896582603455
+ },
+ "constant": {
+  "relative_error_of_mean": 0.03443096950650215,
+  "max_abs_z_score": 2.1116068363189697,
+  "frac_params_|z|>3": 0.0,
+  "total_variance": 4.598686695098877,
+  "cosine_mean_vs_true": 0.9996814727783203,
+  "variance_vs_no_baseline": 0.13231672789767632
+ },
+ "value": {
+  "relative_error_of_mean": 0.010692121461033821,
+  "max_abs_z_score": 0.816487193107605,
+  "frac_params_|z|>3": 0.0,
+  "total_variance": 2.8335821628570557,
+  "cosine_mean_vs_true": 0.9999785423278809,
+  "variance_vs_no_baseline": 0.08152986817259242
+ },
+ "action_dependent": {
+  "relative_error_of_mean": 1.5425797700881958,
+  "max_abs_z_score": 74325204992.0,
+  "frac_params_|z|>3": 0.6228070259094238,
+  "total_variance": 6.275201797485352,
+  "cosine_mean_vs_true": -0.7768233418464661,
+  "variance_vs_no_baseline": 0.1805546286999284
+ },
+ "none_practical": {
+  "relative_error_of_mean": 0.10618491470813751,
+  "max_abs_z_score": 4.7954325675964355,
+  "frac_params_|z|>3": 0.08771929889917374,
+  "total_variance": 36.096187591552734,
+  "cosine_mean_vs_true": 0.9992771148681641,
+  "variance_vs_no_baseline": 1.038585524163931
+ },
+ "pass": true
+}

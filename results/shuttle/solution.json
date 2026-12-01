@@ -1,0 +1,77 @@
+{
+ "enum_threshold_t0": 13,
+ "vi_threshold": 13,
+ "pi_threshold": 13,
+ "vi_iterations": 500,
+ "pi_iterations": 6,
+ "pi_trace": [
+  {
+   "iteration": 0,
+   "n_dispatch_states": 196,
+   "threshold": 3,
+   "V0": 2203.9132560965536,
+   "changed": 196
+  },
+  {
+   "iteration": 1,
+   "n_dispatch_states": 172,
+   "threshold": 26,
+   "V0": 1330.4695996045446,
+   "changed": 28
+  },
+  {
+   "iteration": 2,
+   "n_dispatch_states": 194,
+   "threshold": 7,
+   "V0": 890.7895485845356,
+   "changed": 22
+  },
+  {
+   "iteration": 3,
+   "n_dispatch_states": 187,
+   "threshold": 14,
+   "V0": 748.6141404005979,
+   "changed": 7
+  },
+  {
+   "iteration": 4,
+   "n_dispatch_states": 188,
+   "threshold": 13,
+   "V0": 581.5812912907401,
+   "changed": 1
+  },
+  {
+   "iteration": 5,
+   "n_dispatch_states": 188,
+   "threshold": 13,
+   "V0": 576.6701677662196,
+   "changed": 0
+  }
+ ],
+ "is_threshold_policy": true,
+ "V_at": {
+  "0": 576.6701677662196,
+  "5": 625.4396580837517,
+  "10": 660.1230257951528,
+  "13": 676.6701677662195,
+  "15": 676.6701677662196,
+  "20": 725.4396580837517,
+  "30": 801.6701677662196,
+  "50": 1001.5277317459537,
+  "100": 1709.042540933824,
+  "150": 2665.0418530651114,
+  "200": 3821.586477183889
+ },
+ "max_abs_enum_vs_vi": 0.0,
+ "max_abs_vi_vs_pi": 4.940375220030546e-09,
+ "policies_identical": true,
+ "end_of_horizon_thresholds": {
+  "0": 13,
+  "490": 13,
+  "495": 12,
+  "496": 14,
+  "497": null,
+  "498": null,
+  "499": null
+ }
+}
