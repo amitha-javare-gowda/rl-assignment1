@@ -87,13 +87,14 @@ def build(a):
               "# Section 2: shuttle MDP (enumeration, value iteration, policy iteration) + its validation\n"
               "python solve_shuttle.py\n"
               "python -m validation.shuttle_checks\n\n"
-              "# Section 3: CartPole-v1, no baseline / value baseline / constant baseline, 5 seeds each\n"
+              "# Section 4: CartPole-v1, no baseline / value baseline / constant baseline, 5 seeds each\n"
               "bash scripts/run_cartpole.sh\n\n"
-              "# Section 4: Pong-v5 on one GPU card (rerun the same command to resume after a stop)\n"
+              "# Section 5: Pong-v5 on one GPU card (rerun the same command to resume after a stop)\n"
+              "#   from a Mac on the VPN, all three at once: bash scripts/launch_deepdish.sh\n"
               "CUDA_VISIBLE_DEVICES=0 bash scripts/run_pong.sh none      # Part 1\n"
               "CUDA_VISIBLE_DEVICES=1 bash scripts/run_pong.sh value     # Part 2\n"
               "LR=0.01 EPISODES=3000 CUDA_VISIBLE_DEVICES=2 bash scripts/run_pong.sh none   # lr check\n\n"
-              "# Policy-gradient validation experiments (Section 6)\n"
+              "# Policy-gradient validation experiments (Section 7)\n"
               "bash scripts/run_validation.sh\n\n"
               "python plots_pg.py && python make_report.py", CODE),
           table([["Command", "What it validates"],
@@ -160,8 +161,8 @@ def build(a):
                  ["Policy network", "4 &rarr; 128 ReLU &rarr; 2 logits (softmax)", "6400 &rarr; 200 ReLU &rarr; 1 logit = P(RIGHT); actions RIGHT (2) / LEFT (3) only"],
                  ["Input", "the 4 state variables", "difference of two consecutive preprocessed frames (handout preprocessing); zeros on the first step"],
                  ["Discount &gamma;", "0.95 (required)", "0.99 (required); return restarted after every point (each rally is independent)"],
-                 ["Optimiser", "Adam, lr 0.01 (handout), one update per episode", "Adam, lr 0.001, one update per 10 episodes (lr 0.01 tested, Section 4)"],
-                 ["Episodes", "1,500 per run, 5 seeds per variant", "up to 12,000 per run (20 GPU-hour budget)"],
+                 ["Optimiser", "Adam, lr 0.01 (handout), one update per episode", "Adam, lr 0.001, one update per 10 episodes (lr 0.01 tested, Section 5)"],
+                 ["Episodes", "1,500 per run, 5 seeds per variant", "2,170-2,570 per run (20-hour budget per run)"],
                  ["Baseline (Part 2)", "learned value network V(s), 4 &rarr; 128 &rarr; 1, Adam 0.01, MSE to G<sub>t</sub>", "learned value network on the frame difference, 6400 &rarr; 200 &rarr; 1, Adam 0.001"],
                  ["Evaluation", "500 episodes sampled from the trained policy, seeds disjoint from training", "500 episodes sampled from the trained policy, in parallel workers"]],
                 [1.3, 2.5, 3.0]),
@@ -177,9 +178,9 @@ def build(a):
             "numerically in PG1). A constant baseline (moving average of returns) is also run as a comparison.")]
     S += cartpole_section()
     S += pong_section()
-    S += [PageBreak(), P("5. Edge cases (policy gradient)", H1), table(edge_pg(), [1.6, 2.4, 2.85], font=7.8)]
-    S += [P("6. Tests that the policy-gradient algorithm is correct", H1)] + pg_validation()
-    S += [P("7. With three more months: further validation and experiments", H1)] + bullets(future())
+    S += [PageBreak(), P("6. Edge cases (policy gradient)", H1), table(edge_pg(), [1.6, 2.4, 2.85], font=7.8)]
+    S += [P("7. Tests that the policy-gradient algorithm is correct", H1)] + pg_validation()
+    S += [P("8. With three more months: further validation and experiments", H1)] + bullets(future())
     doc = SimpleDocTemplate("report.pdf", pagesize=letter, leftMargin=0.75 * inch, rightMargin=0.75 * inch,
                             topMargin=0.7 * inch, bottomMargin=0.7 * inch,
                             title="Assignment 1: Value/Policy Iteration and Policy Gradient")

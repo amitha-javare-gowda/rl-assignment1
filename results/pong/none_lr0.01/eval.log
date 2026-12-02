@@ -1,0 +1,16 @@
+A.L.E: Arcade Learning Environment (version 0.12.1+8a8fafb)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.12.1+8a8fafb)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.12.1+8a8fafb)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.12.1+8a8fafb)
+[Powered by Stella]
+/nfs/home/xas1117/rl-assignment1/train_pong_pg.py:52: RuntimeWarning: overflow encountered in exp
+  p = 1.0 / (1.0 + np.exp(-(w["fc2.weight"] @ h + w["fc2.bias"])[0]))
+/nfs/home/xas1117/rl-assignment1/train_pong_pg.py:52: RuntimeWarning: overflow encountered in exp
+  p = 1.0 / (1.0 + np.exp(-(w["fc2.weight"] @ h + w["fc2.bias"])[0]))
+/nfs/home/xas1117/rl-assignment1/train_pong_pg.py:52: RuntimeWarning: overflow encountered in exp
+  p = 1.0 / (1.0 + np.exp(-(w["fc2.weight"] @ h + w["fc2.bias"])[0]))
+/nfs/home/xas1117/rl-assignment1/train_pong_pg.py:52: RuntimeWarning: overflow encountered in exp
+  p = 1.0 / (1.0 + np.exp(-(w["fc2.weight"] @ h + w["fc2.bias"])[0]))

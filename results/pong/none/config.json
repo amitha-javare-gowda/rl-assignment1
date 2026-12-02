@@ -1,0 +1,16 @@
+{
+ "baseline": "none",
+ "gamma": 0.99,
+ "lr": 0.001,
+ "value_lr": 0.001,
+ "batch": 10,
+ "workers": 4,
+ "episodes": 12000,
+ "no_reset_at_point": false,
+ "max_hours": 20.0,
+ "ckpt_every": 20,
+ "resume": false,
+ "seed": 0,
+ "device": "auto",
+ "out": "results/pong/none"
+}

@@ -1,0 +1,26 @@
+{
+ "none": {
+  "episodes": 2570,
+  "best_ma100": -1.5,
+  "final_ma100": -1.65,
+  "hours": 20.09044267177582,
+  "first_ep_ma100_above_minus10": 2263,
+  "first_ep_ma100_above_0": null
+ },
+ "value": {
+  "episodes": 2170,
+  "best_ma100": 1.71,
+  "final_ma100": 1.71,
+  "hours": 20.091558180650075,
+  "first_ep_ma100_above_minus10": 1595,
+  "first_ep_ma100_above_0": 1989
+ },
+ "none_lr0.01": {
+  "episodes": 2530,
+  "best_ma100": -7.21,
+  "final_ma100": -8.08,
+  "hours": 20.09189281112618,
+  "first_ep_ma100_above_minus10": 2104,
+  "first_ep_ma100_above_0": null
+ }
+}

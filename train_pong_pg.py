@@ -11,10 +11,10 @@ probabilities with PyTorch on the GPU and takes one Adam step on
     loss = mean_t [ -log pi(a_t|s_t) * (G_t - b(s_t)) ].
 Episodes in a batch never mix old and new weights.
 
-Learning rate: Adam 1e-3 instead of the handout's 0.01 (allowed if stated). Per
-update the gradient is an average over ~10k correlated steps of a 1.3M-parameter
-network; at 0.01 the first few Adam steps move every weight by ~0.01, which
-saturates the policy (P(RIGHT) -> 0 or 1) before it can learn. See report.
+Learning rate: Adam 1e-3 instead of the handout's 0.01 (allowed if stated). Tested
+directly: with the same 20-hour budget, lr 0.01 reached a 100-episode average of
+-7.2 against -1.5 at 1e-3, learned less steadily (a drop from -9.6 to -13.4 around
+episode 2,200) and drove some logits large enough to overflow exp() in float32.
 """
 import argparse
 import json
